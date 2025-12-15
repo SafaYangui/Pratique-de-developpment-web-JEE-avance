@@ -1,7 +1,7 @@
 package com.example.demo;
 
-import com.example.demo.entities.Product;
-import com.example.demo.repositories.ProductRepository;
+import com.example.demo.back.entities.Product;
+import com.example.demo.back.repositories.ProductRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.boot.SpringApplication;

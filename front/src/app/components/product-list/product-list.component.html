@@ -1,0 +1,29 @@
+<h2>Liste des Produits</h2>
+
+<table>
+  <thead>
+  <tr>
+    <th>ID</th>
+    <th>Nom</th>
+
+    <th>Prix</th>
+    <th>Quantité</th>
+    <th>Actions</th>
+  </tr>
+  </thead>
+  <tbody>
+  <tr *ngFor="let product of products">
+    <td>{{product.id}}</td>
+    <td>{{product.name}}</td>
+
+    <td>{{product.price}}</td>
+    <td>{{product.quantity}}</td>
+    <td>
+      <button [routerLink]="['/product-form', product.id]">Modifier</button>
+
+      <button (click)="product.id !== undefined && deleteProduct(product.id)">Supprimer</button>
+
+    </td>
+  </tr>
+  </tbody>
+</table>

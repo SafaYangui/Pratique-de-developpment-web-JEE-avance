@@ -4,8 +4,8 @@ import org.springframework.boot.CommandLineRunner;
 import org.springframework.stereotype.Component;
 import org.springframework.beans.factory.annotation.Autowired;
 
-import com.example.demo.entities.Product;
-import com.example.demo.repositories.ProductRepository;
+import com.example.demo.back.entities.Product;
+import com.example.demo.back.repositories.ProductRepository;
 
 @Component
 public class DataInitializer implements CommandLineRunner {

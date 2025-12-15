@@ -1,0 +1,15 @@
+<h2>{{ isEditMode ? 'Modifier Produit' : 'Créer Produit' }}</h2>
+
+<form (ngSubmit)="saveProduct()">
+  <label>Nom :</label>
+  <input type="text" [(ngModel)]="product.name" name="name" required>
+
+  <label>Prix :</label>
+  <input type="number" [(ngModel)]="product.price" name="price" required>
+
+  <label>Quantité :</label>
+  <input type="number" [(ngModel)]="product.quantity" name="quantity" required>
+
+  <button type="submit">{{ isEditMode ? 'Modifier' : 'Créer' }}</button>
+  <button type="button" routerLink="/products">Annuler</button>
+</form>
